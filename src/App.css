@@ -1,0 +1,86 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg, #eef2ff, #f8fafc);
+}
+
+/* App container */
+.app {
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* Title */
+.titre {
+  text-align: center;
+  font-size: 36px;
+  color: #1e3a8a;
+  margin-bottom: 15px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+/* NAVBAR */
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  background: #1e3a8a;
+  padding: 12px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  background: #3b82f6;
+}
+
+/* LOGIN / STATUS BOX */
+.status-box {
+  background: white;
+  padding: 15px;
+  margin-top: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+/* MAIN CARD */
+.card {
+  background: white;
+  margin-top: 20px;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+}
+
+/* IMAGE STYLE */
+.card img {
+  display: block;
+  margin: 15px auto;
+  width: 120px;
+}
+
+/* LIST STYLE */
+.card ul {
+  padding-left: 20px;
+}
+
+.card ul li {
+  margin-bottom: 6px;
+}
+
+/* AUDIO PLAYER */
+audio {
+  width: 100%;
+  margin-top: 15px;
+}
